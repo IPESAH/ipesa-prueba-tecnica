@@ -64,7 +64,6 @@ begin
     if sysError <> SysOk then
         DisplayStatus("Error SetDigout");
     end if;
-    g_iOutputState := iValue;
     RefreshScreen;
 end;
 
